@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#101b33"/>
+      <stop offset="1" stop-color="#16233f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#bcd0f5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <g stroke="#2c3e63" stroke-opacity="0.28" stroke-width="1">
+    <line x1="0" y1="180" x2="1600" y2="180"/>
+    <line x1="0" y1="360" x2="1600" y2="360"/>
+    <line x1="0" y1="540" x2="1600" y2="540"/>
+    <line x1="0" y1="720" x2="1600" y2="720"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <g fill="#9fc1ff">
+    <circle cx="180" cy="120" r="3" opacity="0.5"/>
+    <circle cx="420" cy="60" r="2" opacity="0.35"/>
+    <circle cx="1280" cy="140" r="3" opacity="0.45"/>
+    <circle cx="1460" cy="320" r="2" opacity="0.35"/>
+    <circle cx="120" cy="420" r="2" opacity="0.3"/>
+    <circle cx="1440" cy="560" r="3" opacity="0.4"/>
+    <circle cx="260" cy="640" r="2" opacity="0.3"/>
+    <circle cx="1360" cy="760" r="2" opacity="0.35"/>
+    <circle cx="80" cy="820" r="3" opacity="0.3"/>
+  </g>
+
+  <text x="800" y="235" text-anchor="middle" font-size="112" font-weight="700" fill="url(#titleGrad)" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">AI 四周年</text>
+  <text x="800" y="300" text-anchor="middle" font-size="32" fill="#8fa3c8" letter-spacing="6" font-family="'PingFang SC','Microsoft YaHei',sans-serif">2022.12.01 — 2026.12.01</text>
+
+  <rect x="500" y="385" width="600" height="170" rx="36" fill="#182741" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="2.5"/>
+  <path d="M 760 555 L 740 618 L 820 555 Z" fill="#182741"/>
+  <path d="M 760 555 L 820 555" stroke="#3b82f6" stroke-opacity="0.7" stroke-width="2.5"/>
+  <text x="790" y="487" text-anchor="middle" font-size="58" fill="#dbeafe" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">人，该怎么办？</text>
+  <rect x="1032" y="425" width="12" height="62" rx="2" fill="#3b82f6"/>
+
+  <g>
+    <circle cx="650" cy="706" r="7" fill="#3b82f6"/>
+    <circle cx="725" cy="706" r="7" fill="#8b5cf6"/>
+    <circle cx="800" cy="706" r="7" fill="#ec4899"/>
+    <circle cx="875" cy="706" r="7" fill="#f59e0b"/>
+    <circle cx="950" cy="706" r="7" fill="#22c55e"/>
+  </g>
+  <g font-size="26" fill="#8fa3c8" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="650" y="756">2022</text>
+    <text x="725" y="756">2023</text>
+    <text x="800" y="756">2024</text>
+    <text x="875" y="756">2025</text>
+    <text x="950" y="756">2026</text>
+  </g>
+</svg>
